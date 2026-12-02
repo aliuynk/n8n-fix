@@ -4,7 +4,7 @@
 
 - **Live Browser Auto-Repair Studio (Free, 100% Client-Side):** https://aliuynk.github.io/n8n-fix/
 - **FlowVault Starter (5 Free Production Workflows + CLI Kit, Pay What You Want `$0+`):** https://github.com/aliuynk/n8n-fix/releases/download/v1.0.0/flowvault-starter-v1.0.0.zip
-- **FlowVault Pro (All 30 Production Workflows + CI Linter, `$14` one-time):** https://tomris.gumroad.com
+- **FlowVault Pro (All 30 Production Workflows + CI Linter, `$14` one-time):** https://tomris.gumroad.com/l/flowvault
 
 ---
 
@@ -53,7 +53,7 @@ Every blueprint includes an `Error Trigger -> Slack` alert branch, `retryOnFail`
 ## Upgrade to FlowVault Pro (`$14`)
 
 Unlock all **30 pre-audited (`100/100`) production systems** across E-Commerce, LangChain AI Agents, B2B CRM Signals, Content Repurposing, Finance OCR & DevOps monitoring + `.github/workflows/n8n-lint.yml`:
-https://tomris.gumroad.com
+https://tomris.gumroad.com/l/flowvault
 
 ## License
 
