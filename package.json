@@ -1,0 +1,26 @@
+{
+  "name": "n8n-fix",
+  "version": "1.0.0",
+  "description": "Deterministic n8n AI-workflow JSON linter, hallucinated-node auto-repair engine, and FlowVault production blueprint validator.",
+  "type": "module",
+  "bin": {
+    "n8n-fix": "./bin/n8n-fix.mjs"
+  },
+  "scripts": {
+    "test": "node ./test/oss-smoke.mjs",
+    "audit:free": "node ./bin/n8n-fix.mjs audit ./workflows/free"
+  },
+  "keywords": [
+    "n8n",
+    "n8n-workflows",
+    "n8n-templates",
+    "linter",
+    "workflow-automation",
+    "ai-agents"
+  ],
+  "author": "aliuynk",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
