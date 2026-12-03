@@ -3,7 +3,7 @@
 **Deterministic linter, hallucinated-node auto-repair engine, and interactive graph debugger for broken ChatGPT/Claude `n8n` workflow JSONs — plus 30 battle-tested production blueprints.**
 
 - **Live Browser Auto-Repair Studio (Free, 100% Client-Side):** https://aliuynk.github.io/n8n-fix/
-- **FlowVault Starter (5 Free Production Workflows + CLI Kit, Pay What You Want `$0+`):** https://github.com/aliuynk/n8n-fix/releases/download/v1.0.0/flowvault-starter-v1.0.0.zip
+- **FlowVault Starter (5 Free Production Workflows + CLI Kit, Pay What You Want `$0+`):** https://tomris.gumroad.com/l/flowvault-starter
 - **FlowVault Pro (All 30 Production Workflows + CI Linter, `$14` one-time):** https://tomris.gumroad.com/l/flowvault
 
 ---
